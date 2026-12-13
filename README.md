@@ -1,4 +1,11 @@
 # solar-system
+
+## Run with the included server
+
+From the repository root, run `npm install` and `npm run dev`, then open `http://localhost:3000`. The scripts in [package.json](package.json) use [server.js](server.js); no build is required.
+
+The server exposes installed jQuery and Three.js under `/vendor/`. A direct `file://` preview does not provide those routes and is not equivalent to running the demo. [index.js](index.js) handles view and scale controls; [space-features.js](space-features.js) contains the additional planet-time and distance data.
+
 Facts About Our Solar System Our solar system consists of our star, the Sun, and everything bound to it by gravity – the planets Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune; dwarf planets such as Pluto; dozens of moons; and millions of asteroids, comets, and meteoroids.
 <br>
 Our planetary system is located in an outer spiral arm of the Milky Way galaxy.

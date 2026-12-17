@@ -32,3 +32,7 @@ The objects of the inner Solar System are composed mostly of rocky materials,[50
 ![Image alt](https://github.com/AndyMagwayer/Portfolio-Website/blob/main/Screenshot%202023-09-17%20094045.png)
 # My Portfolio Website
 ![Image alt](https://github.com/AndyMagwayer/solar-system/blob/main/solar-sytem.jpg)
+
+## Interpret the distance readouts
+
+The calculator displays current, minimum, and maximum distance. For the current modeled distance, [`space-features.js`](space-features.js) estimates one-way light delay by dividing by 299,792 km/s and travel time by dividing by the selected constant speed in km/h. Compare two speed presets with the same planet pair: travel time changes, but the distance and light delay do not depend on the preset. These are educational estimates, not trajectory predictions.

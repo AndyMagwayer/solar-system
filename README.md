@@ -32,3 +32,7 @@ The objects of the inner Solar System are composed mostly of rocky materials,[50
 ![Image alt](https://github.com/AndyMagwayer/Portfolio-Website/blob/main/Screenshot%202023-09-17%20094045.png)
 # My Portfolio Website
 ![Image alt](https://github.com/AndyMagwayer/solar-system/blob/main/solar-sytem.jpg)
+
+## What the orbital model leaves out
+
+[`space-features.js`](space-features.js) calculates each modeled planet position on a circle using its orbit period and speed of progression from the same time reference. It uses the straight-line separation between those positions. Do not expect the Current distance to match an ephemeris: this calculation does not use measured orbital phase or eccentricity.

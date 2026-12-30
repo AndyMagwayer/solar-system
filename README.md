@@ -32,3 +32,7 @@ The objects of the inner Solar System are composed mostly of rocky materials,[50
 ![Image alt](https://github.com/AndyMagwayer/Portfolio-Website/blob/main/Screenshot%202023-09-17%20094045.png)
 # My Portfolio Website
 ![Image alt](https://github.com/AndyMagwayer/solar-system/blob/main/solar-sytem.jpg)
+
+## Keep view class changes scoped to the universe
+
+In [index.js](index.js), `setView()` removes all classes from `#universe` before applying the chosen scale/mode pair. The planet-selection handler similarly replaces the classes of `#solar-system`. If adapting the visualization with custom theme classes, put persistent styling on an outer wrapper or change only the mode classes; otherwise switching Speed, Size, Distance or Time can silently remove integration styles.

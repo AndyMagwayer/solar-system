@@ -32,3 +32,7 @@ The objects of the inner Solar System are composed mostly of rocky materials,[50
 ![Image alt](https://github.com/AndyMagwayer/Portfolio-Website/blob/main/Screenshot%202023-09-17%20094045.png)
 # My Portfolio Website
 ![Image alt](https://github.com/AndyMagwayer/solar-system/blob/main/solar-sytem.jpg)
+
+## Keep planet identity separate from link state
+
+The `#data a` click callback in [index.js](index.js) reads the entire clicked link class attribute as `ref`, applies it to `#solar-system`, and only then updates the `active` state of the links. Thus clicking an already active planet can copy the selection class along with its planet identifier. If adding additional link classes, extract a dedicated planet identifier (for example a data attribute) before updating the scene, rather than reusing the complete class string.

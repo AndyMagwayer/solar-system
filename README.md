@@ -32,3 +32,7 @@ The objects of the inner Solar System are composed mostly of rocky materials,[50
 ![Image alt](https://github.com/AndyMagwayer/Portfolio-Website/blob/main/Screenshot%202023-09-17%20094045.png)
 # My Portfolio Website
 ![Image alt](https://github.com/AndyMagwayer/solar-system/blob/main/solar-sytem.jpg)
+
+## Validate custom calculator speed before dividing
+
+[space-features.js](space-features.js) uses `parseFloat($('#calc-speed-input').val()) || 40000`. A blank or zero value falls back to 40,000 km/h; a negative number is truthy and reaches `distance / speed`, then the duration formatter displays `0 hours` for a nonpositive result. When exposing the custom speed field, reject nonfinite or nonpositive values explicitly; test positive, zero and negative entries against the same distinct planet pair.

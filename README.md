@@ -32,3 +32,7 @@ The objects of the inner Solar System are composed mostly of rocky materials,[50
 ![Image alt](https://github.com/AndyMagwayer/Portfolio-Website/blob/main/Screenshot%202023-09-17%20094045.png)
 # My Portfolio Website
 ![Image alt](https://github.com/AndyMagwayer/solar-system/blob/main/solar-sytem.jpg)
+
+## Keep one camera transition per planet selection
+
+In [webgl-universe.js](webgl-universe.js), clicking a planet mesh both invokes its matching `#data` link through `dataLink.click()` and calls `flyTo(hitId)` directly. The data link's own listener also calls `flyTo()`; each invocation schedules its own 1.2-second camera animation. When maintaining the viewer, choose one path to start a transition, keep link selection in sync, and cancel a prior transition when a different planet is selected. A useful check is to click a planet on the canvas, then immediately select another from the menu: only the latest target should win. This describes the current source, not a browser test.
